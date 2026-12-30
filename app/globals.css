@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --color-accent: #5fb4a2;
+  --color-primary: #203a4c;
+  --color-ink: #33323d;
+  --color-background: #fafafa;
+  --color-input: #eaeaeb;
+  --color-error: #f43030;
+
+  --font-heading: var(--font-ibarra), Georgia, serif;
+  --font-body: var(--font-public-sans), Arial, sans-serif;
+  --content-max-width: 69.375rem;
+}
+
+html {
+  background: var(--color-background);
+}
+
+body {
+  margin: 0;
+  color: var(--color-ink);
+  background: var(--color-background);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.875rem;
+}
+
+.site-container {
+  width: min(calc(100% - 4rem), var(--content-max-width));
+  margin-inline: auto;
+}
+
+@media (min-width: 48rem) {
+  .site-container {
+    width: min(calc(100% - 5rem), var(--content-max-width));
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+.type-heading-1,
+.type-heading-2,
+.type-heading-3 {
+  font-family: var(--font-heading);
+}
+
+.type-heading-1 {
+  font-size: 3.125rem;
+  font-weight: 700;
+  line-height: 3.125rem;
+  letter-spacing: -0.4464px;
+}
+
+.type-heading-2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 2.625rem;
+  letter-spacing: -0.3571px;
+}
+
+.type-heading-3 {
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 2.25rem;
+  letter-spacing: -0.2857px;
+}
+

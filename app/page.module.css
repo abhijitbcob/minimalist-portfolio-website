@@ -1,0 +1,130 @@
+.hero {
+  margin-top: 2.5rem;
+}
+
+.heroPicture,
+.aboutPicture {
+  display: block;
+}
+
+.heroPicture img,
+.aboutPicture img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.heroContent {
+  padding-top: 1.5rem;
+}
+
+.hero .heroTitle {
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+  line-height: 2.625rem;
+  letter-spacing: -0.3571px;
+}
+
+.hero .heroButton,
+.about .aboutButton {
+  font-weight: 400;
+}
+
+.about {
+  margin-top: 6rem;
+  scroll-margin-top: 2rem;
+}
+
+.aboutContent {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 2rem;
+  padding: 2rem 0 3.1875rem;
+  border-block: 1px solid rgb(51 50 61 / 15%);
+}
+
+.aboutCopy {
+  margin-block: 1.75rem 1.5rem;
+  color: rgb(51 50 61 / 80%);
+  font-size: 1rem;
+  line-height: 1.875rem;
+  letter-spacing: -0.1px;
+}
+
+.about .aboutButton {
+  min-width: 12.625rem;
+}
+
+.contactCallout {
+  margin-block: 7.1875rem 5rem;
+}
+
+@media (min-width: 48rem) {
+  .hero {
+    position: relative;
+    margin-top: 2.9375rem;
+  }
+
+  .heroContent {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: min(514px, 80%);
+    padding: 3.5rem 3.5rem 0 0;
+    background: var(--color-background);
+  }
+
+  .hero .heroTitle {
+    margin-bottom: 3rem;
+  }
+
+  .about {
+    display: grid;
+    grid-template-columns: minmax(0, 281fr) minmax(0, 339fr);
+    gap: min(9vw, 4.3125rem);
+  }
+
+  .aboutPicture img {
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .aboutContent {
+    min-height: 37.5rem;
+    margin-top: 0;
+    padding-block: 3.125rem 2.875rem;
+  }
+
+  .contactCallout {
+    margin-block: 6rem;
+  }
+}
+
+@media (min-width: 75rem) {
+  .hero {
+    margin-top: 3.375rem;
+  }
+
+  .heroContent {
+    width: 27.8125rem;
+    padding-right: 3.4375rem;
+  }
+
+  .hero .heroTitle {
+    margin-bottom: 3.3125rem;
+    font-size: 3.125rem;
+    line-height: 3.125rem;
+    letter-spacing: -0.4464px;
+  }
+
+  .about {
+    grid-template-columns: minmax(0, 33.75rem) minmax(0, 21.875rem);
+    gap: 7.8125rem;
+    margin-top: 9.375rem;
+  }
+
+  .contactCallout {
+    margin-block: 9.375rem;
+  }
+}

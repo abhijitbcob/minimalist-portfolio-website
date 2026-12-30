@@ -1,0 +1,189 @@
+.header {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 2rem;
+}
+
+.logoLink,
+.socialLink {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.skipLink {
+  position: fixed;
+  z-index: 10;
+  top: 1rem;
+  left: 1rem;
+  padding: 0.5rem 1rem;
+  color: var(--color-background);
+  background: var(--color-primary);
+  transform: translateY(-200%);
+}
+
+.skipLink:focus {
+  transform: translateY(0);
+}
+
+.desktopNav {
+  display: none;
+}
+
+.navLink {
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 0.875rem;
+  letter-spacing: 0.125rem;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.navLink:hover {
+  color: var(--color-accent);
+}
+
+.logoLink:focus-visible,
+.navLink:focus-visible,
+.menuToggle:focus-visible,
+.socialLink:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
+.menuToggle {
+  display: grid;
+  width: 1.5rem;
+  height: 2rem;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.mobileNav {
+  position: absolute;
+  top: calc(100% + 1.5rem);
+  right: 0;
+  display: flex;
+  width: 13.9375rem;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding-block: 2.5rem;
+  color: #fff;
+  background: var(--color-ink);
+}
+
+.mobileNav[hidden] {
+  display: none;
+}
+
+.contactCallout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.5rem;
+  text-align: center;
+}
+
+.contactRule {
+  display: none;
+}
+
+.contactCallout .contactButton {
+  font-weight: 400;
+}
+
+.footer {
+  color: #fff;
+  background: var(--color-ink);
+}
+
+.footerInner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.5rem;
+  padding-block: 3.5rem;
+}
+
+.footerLogo img,
+.socialLink img {
+  filter: brightness(0) invert(1);
+}
+
+.footerNav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.socialLinks {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+@media (min-width: 48rem) {
+  .header {
+    padding-top: 4rem;
+  }
+
+  .desktopNav {
+    display: flex;
+    align-items: center;
+    gap: 2.625rem;
+  }
+
+  .menuToggle,
+  .mobileNav {
+    display: none;
+  }
+
+  .contactCallout {
+    flex-direction: row;
+    gap: 2rem;
+    text-align: left;
+  }
+
+  .contactTitle {
+    flex: 0 1 21.875rem;
+  }
+
+  .contactRule {
+    display: block;
+    height: 1px;
+    flex: 1;
+    background: rgb(51 50 61 / 15%);
+  }
+
+  .footerInner {
+    min-height: 5rem;
+    flex-direction: row;
+    gap: 3rem;
+    padding-block: 0;
+  }
+
+  .footerNav {
+    flex-direction: row;
+    gap: 2.625rem;
+  }
+
+  .socialLinks {
+    margin-left: auto;
+  }
+}
+
+@media (min-width: 75rem) {
+  .desktopNav .navLink[aria-current="page"] {
+    color: var(--color-accent);
+  }
+}

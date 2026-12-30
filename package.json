@@ -1,0 +1,21 @@
+{
+  "name": "minimalist-portfolio-workflow",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "start": "next start",
+    "test:smoke": "playwright test --config=playwright.smoke.config.mjs"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "postcss": "^8.5.0",
+    "tailwindcss": "^4.3.5"
+  }
+}

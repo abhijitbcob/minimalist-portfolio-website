@@ -1,0 +1,25 @@
+.srOnly { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+.list { margin-top:2.5rem; }
+.row + .row { margin-top:4.5rem; }
+.image, .image img { display:block; width:100%; }
+.image img { height:auto; }
+.copy { border-block:1px solid rgb(51 50 61 / 15%); padding:1.5rem 0; margin-top:2rem; }
+.copy p { color:rgb(51 50 61 / 80%); margin:1.5rem 0; line-height:1.875rem; }
+.callout { margin-block:7.1875rem 5rem; }
+@media (min-width:48rem) {
+ .list { margin-top:2.9375rem; }
+ .row { display:grid; grid-template-columns:minmax(0, 339fr) minmax(0, 281fr); gap:4.3125rem; align-items:stretch; }
+ .row + .row { margin-top:5rem; }
+ .row:nth-of-type(even) { grid-template-columns:minmax(0, 281fr) minmax(0, 339fr); }
+ .row:nth-of-type(even) .image { order:2; }
+ .copy { margin:0; display:flex; flex-direction:column; align-items:flex-start; justify-content:center; padding:2rem 0; }
+ .copy p { margin:1.75rem 0 1.5rem; }
+ .callout { margin-block:6rem; }
+}
+@media (min-width:75rem) {
+ .list { margin-top:3.375rem; }
+ .row { grid-template-columns:33.75rem 21.875rem; gap:7.8125rem; }
+ .row:nth-of-type(even) { grid-template-columns:21.875rem 33.75rem; padding-left:5.9375rem; gap:7.8125rem; }
+ .row + .row { margin-top:5rem; }
+ .callout { margin-block:9.375rem; }
+}
