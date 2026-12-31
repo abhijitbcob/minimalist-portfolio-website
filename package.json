@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "start": "next start",
+    "build": "next build",
     "test:smoke": "playwright test --config=playwright.smoke.config.mjs"
   },
   "dependencies": {
